@@ -1,0 +1,70 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           ARQUIVOS DE PRODUÇÃO - CLASH ROYALE GUIDE          ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📁 CONTEÚDO DA PASTA:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ index.html           - Página principal (1.30 kB)
+✅ assets/              - Pasta com recursos compilados
+   ├── index-*.js       - JavaScript compilado (301 kB)
+   ├── index-*.css      - Estilos CSS compilados (85 kB)
+   └── *.jpg            - Imagens otimizadas
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 COMO USAR:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. HOSPEDAGEM WEB:
+   - Faça upload de TODOS os arquivos desta pasta para seu servidor
+   - Mantenha a estrutura de pastas intacta
+   - Configure o servidor para servir index.html como página inicial
+
+2. SERVIDORES COMPATÍVEIS:
+   ✓ Apache
+   ✓ Nginx  
+   ✓ Netlify
+   ✓ Vercel
+   ✓ GitHub Pages
+   ✓ Qualquer servidor de arquivos estáticos
+
+3. TESTE LOCAL:
+   - Opção 1: Abra index.html diretamente no navegador
+   - Opção 2: Use um servidor local:
+     • npx serve .
+     • python -m http.server
+     • php -S localhost:8000
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ CARACTERÍSTICAS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Arquivos otimizados e minificados
+✅ CSS: 85 KB (13.5 KB comprimido)
+✅ JS: 302 KB (94 KB comprimido)
+✅ Pronto para produção
+✅ SEO otimizado
+✅ Responsivo (mobile e desktop)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️ IMPORTANTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• NÃO modifique os nomes dos arquivos na pasta assets/
+• NÃO altere a estrutura de pastas
+• Certifique-se de que o servidor suporta gzip/brotli para melhor performance
+• Os arquivos já estão prontos para cache (use cache-control headers)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 SUPORTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Se precisar de ajuda com a hospedagem ou configuração,
+consulte a documentação do seu provedor de hospedagem.
+
+Versão: 1.0.0
+Data do Build: $(date)
